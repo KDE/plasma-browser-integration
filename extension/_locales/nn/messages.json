@@ -33,7 +33,7 @@
         "message": "Ring opp på «$1»"
     },
     "kdeconnect_open_device": {
-        "message": "Opna på «%1»"
+        "message": "Opna på «$1»"
     },
     "kdeconnect_open_via": {
         "message": "Send via KDE Connect"
