@@ -1,0 +1,191 @@
+{
+    "browseraction_mpris_enable_on": {
+        "message": "Media boşqaruvini quyidagilarda yoqiş:"
+    },
+    "browseraction_mpris_title": {
+        "message": "Media boşqaruvi"
+    },
+    "browseraction_title": {
+        "message": "Plasma brauzer integratsiyasi"
+    },
+    "general_error_host_disconnected_title": {
+        "message": "Mahalliy xost kutilmaganda uzilib qoldi."
+    },
+    "general_error_not_supported_os": {
+        "message": "Uşbu kengaytma faqat Linux va FreeBSD-da qöllab-quvvatlanadi."
+    },
+    "general_error_not_supported_os_title": {
+        "message": "Qöllab-quvvatlanmaydigan operatsion tizim"
+    },
+    "general_error_startup_failed": {
+        "message": "'plasma-browser-integration' paketi töğri örnatilganligiga va sizda Plasma 5.13 yoki undan keyingi versiyasi işlayotganligiga işonç hosil qiling."
+    },
+    "general_error_startup_failed_title": {
+        "message": "Mahalliy xostga ulanib bölmadi."
+    },
+    "general_error_startup_failed_wiki_link": {
+        "message": "Köproq maʼlumot oliş uçun loyiha viki-sahifasiga taşrif buyuring"
+    },
+    "general_error_unknown": {
+        "message": "Nomaʼlum xato"
+    },
+    "kdeconnect_call_device": {
+        "message": "'$1' orqali qönğiroq qiliş"
+    },
+    "kdeconnect_open_device": {
+        "message": "'$1' da oçiş"
+    },
+    "kdeconnect_open_via": {
+        "message": "KDE Connect orqali oçiş"
+    },
+    "options_about_bugs": {
+        "message": "Agar muammo topsangiz, iltimos, <a href=\"$1\">oçiq xatolar röyxatini</a> tekşiring va keyin <a href=\"$2\">xato haqida hisobot yuboring</a>."
+    },
+    "options_about_changelog_link": {
+        "message": "Özgarişlar jurnalini köriş"
+    },
+    "options_about_copyright": {
+        "message": "© 2017-2020 Kai Uwe Broulik va David Edmundson"
+    },
+    "options_about_created_by_kde": {
+        "message": "Uşbu brauzer kengaytmasi <a href=\"$1\">KDE hamjamiyati</a> tomonidan yaratilgan. Uşbu loyiha haqida batafsil maʼlumotni <a href=\"$2\">KDE hamjamiyati vikisida</a> topişingiz mumkin."
+    },
+    "options_about_donate": {
+        "message": "Agar sizga körganlaringiz maʼqul kelgan bölsa, imkon qadar eng yaxşi erkin dasturiy taʼminotni yaratişda davom etişimiz uçun <a href=\"$1\">KDE-ga xayriya qilişni</a> öylab köring."
+    },
+    "options_about_extension_version": {
+        "message": "Kengaytma versiyasi: $1"
+    },
+    "options_about_host_version": {
+        "message": "Xost versiyasi: $1"
+    },
+    "options_about_kde": {
+        "message": "KDE — bu <a href=\"$1\">Erkin dasturiy taʼminot</a> işlab çiqişga sodiq bölgan dasturiy taʼminot muhandislari, rassomlar, yozuvçilar, tarjimonlar va ijodkorlarning butunjahon hamjamiyatidir. KDE Plasma iş stoli muhitini, yuzlab ilovalarni va ularni qöllab-quvvatlaydigan köplab dasturiy taʼminot kutubxonalarini işlab çiqaradi. KDE — bu hamkorlikdagi taşkilot: heç bir yakka tuzilma uning yönalişi yoki mahsulotlarini nazorat qilmaydi. Buning örniga, biz dunyodagi eng yaxşi Erkin dasturiy taʼminotni yaratişdek umumiy maqsadga erişiş uçun birgalikda işlaymiz. Har kim, jumladan siz ham KDE-ga <a href=\"$2\">qöşilişingiz va hissa qöşişingiz</a> mumkin. KDE hamjamiyati va biz işlab çiqarayotgan dasturiy taʼminot haqida köproq maʼlumot oliş uçun <a href=\"$3\">$3</a> saytiga taşrif buyuring."
+    },
+    "options_about_license": {
+        "message": "Litsenziya: <a href=\"$1\">GNU General Public License 3-versiyasi</a>"
+    },
+    "options_about_translated_by": {
+        "message": "Tarjimon: $1"
+    },
+    "options_about_translators": {
+        "message": "Mirzobek Idiyev"
+    },
+    "options_heading_krunner": {
+        "message": "Plasma qidiruvi"
+    },
+    "options_not_supported_os": {
+        "message": "Uşbu kengaytma bu operatsion tizimda qöllab-quvvatlanmaydi."
+    },
+    "options_plugin_breezeScrollBars_description": {
+        "message": "Bu öz aylantiriş çiziqlariga allaqaçon maxsus uslub qöllaydigan veb-saytlarning körinişiga xalaqit berişi mumkin."
+    },
+    "options_plugin_breezeScrollBars_title": {
+        "message": "Breeze uslubidagi aylantiriş çiziqlaridan foydalaniş"
+    },
+    "options_plugin_downloads_addToRecentDocuments": {
+        "message": "Yuklab olingan fayllarni oxirgi hujjatlarga qöşiş"
+    },
+    "options_plugin_downloads_inhibitSuspend": {
+        "message": "Yuklab oliş vaqtida tizimning uyqu rejimiga ötişini oldini oliş"
+    },
+    "options_plugin_downloads_saveOriginUrl": {
+        "message": "Fayl yuklab olingan URL manzilni fayl atributlarida saqlaş"
+    },
+    "options_plugin_downloads_saveOriginUrl_description": {
+        "message": "Eslatma: URL manzilda fayl boşqalar uçun oçiq bölganda yoki ular bilan baham körilganda oşkor bölişi mumkin bölgan maxfiy maʼlumotlar bölişi mumkin"
+    },
+    "options_plugin_downloads_title": {
+        "message": "Yuklab olişlarni bildirişnomalar hududida körsatiş"
+    },
+    "options_plugin_historyrunner_title": {
+        "message": "Brauzer tarixi böyiça qidiriş"
+    },
+    "options_plugin_kdeconnect_description": {
+        "message": "Havolalarga ularni <a href=\"$1\">KDE Connect</a> yordamida telefoningizga va boşqa juftlangan qurilmalarga yuboriş imkonini beruvçi kontekst menyusi bandini qöşadi."
+    },
+    "options_plugin_kdeconnect_title": {
+        "message": "KDE Connect orqali yuboriş"
+    },
+    "options_plugin_mpris_description": {
+        "message": "Media boşqaruvçisi plazmoidi yordamida veb-saytlardagi video va audio pleyerlarni boşqariş imkonini beradi."
+    },
+    "options_plugin_mpris_media_blocklist_title": {
+        "message": "Quyidagi domenlarda media boşqaruvini bloklaş:"
+    },
+    "options_plugin_mpris_media_sessions_description": {
+        "message": "Hozirda ijro etilayotgan kontentning metamaʼlumotlari va eskizlarini ajratib oliş."
+    },
+    "options_plugin_mpris_media_sessions_title": {
+        "message": "Kengaytirilgan media boşqaruvi"
+    },
+    "options_plugin_mpris_title": {
+        "message": "Media boşqaruvi"
+    },
+    "options_plugin_purpose_description": {
+        "message": "\"Ulaşiş...\" kontekst menyusi bandini qöşadi."
+    },
+    "options_plugin_purpose_title": {
+        "message": "Kontent ulaşiş"
+    },
+    "options_plugin_tabsrunner_description": {
+        "message": "<a id=\"$1\" href=\"$2\">Plasma qidiruv sozlamalari</a>da “Brauzer varaqlari” moduli yoqilganligiga işonç hosil qiling."
+    },
+    "options_plugin_tabsrunner_title": {
+        "message": "Brauzer varaqlarini “Buyruqni bajariş” oynasidan topiş"
+    },
+    "options_save_failed": {
+        "message": "Sozlamalarni saqlaş muvaffaqiyatsiz tugadi"
+    },
+    "options_save_success": {
+        "message": "Sozlamalar muvaffaqiyatli saqlandi"
+    },
+    "options_tab_about": {
+        "message": "Haqida"
+    },
+    "options_tab_general": {
+        "message": "Umumiy"
+    },
+    "options_tab_mpris": {
+        "message": "Media boşqaruvi"
+    },
+    "options_title": {
+        "message": "Plasma integratsiyasi sozlamalari"
+    },
+    "permission_request_already": {
+        "message": "Siz uşbu ruxsatni allaqaçon bergansiz."
+    },
+    "permission_request_button_request": {
+        "message": "Ruxsat söraş"
+    },
+    "permission_request_button_revoke": {
+        "message": "Ruxsatni qaytarib oliş"
+    },
+    "permission_request_historyrunner_1": {
+        "message": "Brauzer tarixi böyiça qidiruv natijalarini taqdim etiş uçun qöşimça ruxsatlar talab qilinadi."
+    },
+    "permission_request_historyrunner_2": {
+        "message": "Bu xususiyatni <a id=\"$1\" href=\"$2\">Plasma qidiruv sozlamalari</a>da öçirib qöyişingiz mumkin."
+    },
+    "permission_request_title": {
+        "message": "Qöşimça ruxsatlar talab qilinadi"
+    },
+    "purpose_share": {
+        "message": "Ulaşiş..."
+    },
+    "purpose_share_failed_text": {
+        "message": "Uşbu kontentni ulaşib bölmadi: $1"
+    },
+    "purpose_share_failed_title": {
+        "message": "Ulaşiş muvaffaqiyatsiz tugadi"
+    },
+    "purpose_share_finished_text": {
+        "message": "Ulaşilgan kontent havolasi ($1) vaqtinçalik xotiraga nusxalandi."
+    },
+    "purpose_share_finished_title": {
+        "message": "Kontent ulaşildi"
+    },
+    "store_description": {
+        "message": "Multitask efficiently by controlling browser functions from the desktop, even while Chrome is in the background. Manage audio and video playback, check downloads in the notification area, send files to your phone using KDE Connect and more inside the KDE Plasma Desktop!\\n\\nThe plasma-browser-integration package must be installed for this extension to work. It should be available from your distribution's package manager when running Plasma 5.13 or later.\\n\\nNOTE: This extension is not supported on Debian."
+    }
+}
