@@ -1,0 +1,142 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+# SPDX-FileCopyrightText: 2026 Mirzobek Idiyev <idiyevmh@gmail.com>
+msgid ""
+msgstr ""
+"Project-Id-Version: plasma-browser-integration-host\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-10-20 00:54+0000\n"
+"PO-Revision-Date: 2026-11-21 20:08+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 26.08.3\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Mirzobek Idiyev"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "idiyevmh@gmail.com"
+
+#: downloadjob.cpp:143
+#, kde-format
+msgid ""
+"This type of file can harm your computer. If you want to keep it, accept "
+"this download from the browser window."
+msgstr ""
+"Bunday turdagi fayl kompyuteringizga zarar yetkazişi mumkin. Saqlab qolişni "
+"istasangiz, brauzer oynasidan yuklab olişni qabul qiling."
+
+#: downloadjob.cpp:261
+#, kde-format
+msgid "Access denied."
+msgstr "Kiriş rad etildi."
+
+#: downloadjob.cpp:262
+#, kde-format
+msgid "Insufficient free space."
+msgstr "Böş joy yetarli emas."
+
+#: downloadjob.cpp:263
+#, kde-format
+msgid "The file name you have chosen is too long."
+msgstr "Siz tanlagan fayl nomi juda uzun."
+
+#: downloadjob.cpp:264
+#, kde-format
+msgid "The file is too large to be downloaded."
+msgstr "Fayl yuklab oliş uçun juda katta."
+
+#: downloadjob.cpp:266
+#, kde-format
+msgid "The file possibly contains malicious contents."
+msgstr "Faylda zararli tarkib bölişi mumkin."
+
+#: downloadjob.cpp:267
+#, kde-format
+msgid "A temporary error has occurred. Please try again later."
+msgstr "Vaqtinçalik xato yuz berdi. Iltimos, keyinroq qayta urinib köring."
+
+#: downloadjob.cpp:269
+#, kde-format
+msgid "A network error has occurred."
+msgstr "Tarmoq xatosi yuz berdi."
+
+#: downloadjob.cpp:270
+#, kde-format
+msgid "The network operation timed out."
+msgstr "Tarmoq amali vaqti tugadi."
+
+#: downloadjob.cpp:271
+#, kde-format
+msgid "The network connection has been lost."
+msgstr "Tarmoq ulanişi uzildi."
+
+#: downloadjob.cpp:272
+#, kde-format
+msgid "The server is no longer reachable."
+msgstr "Server bilan boğlanib bölmaydi."
+
+#: downloadjob.cpp:274
+#, kde-format
+msgid "A server error has occurred."
+msgstr "Server xatosi yuz berdi."
+
+#: downloadjob.cpp:278
+#, kde-format
+msgid "The server does not have the requested data."
+msgstr "Serverda söralgan maʼlumotlar yöq."
+
+#: downloadjob.cpp:280
+#, kde-format
+msgid "The browser application closed unexpectedly."
+msgstr "Brauzer ilovasi kutilmaganda yopildi."
+
+#: downloadjob.cpp:286
+#, kde-format
+msgid "An unknown error occurred while downloading."
+msgstr "Yuklab oliş vaqtida nomaʼlum xatolik yuz berdi."
+
+#: downloadjob.cpp:324
+#, kde-format
+msgctxt "Job heading, like 'Copying'"
+msgid "Downloading"
+msgstr "Yuklab olinmoqda"
+
+#: downloadjob.cpp:325
+#, kde-format
+msgctxt "The URL being downloaded"
+msgid "Source"
+msgstr "Manba"
+
+#: downloadjob.cpp:326
+#, kde-format
+msgctxt "The location being downloaded to"
+msgid "Destination"
+msgstr "Manzil"
+
+#: historyrunnerplugin.cpp:108
+#, kde-format
+msgctxt "Dummy search result"
+msgid "Additional permissions are required"
+msgstr "Qöşimça ruxsatlar talab qilinadi"
+
+#: tabsrunnerplugin.cpp:38
+#, kde-format
+msgid "Mute Tab"
+msgstr "Varaq ovozini öçiriş"
+
+#: tabsrunnerplugin.cpp:43
+#, kde-format
+msgid "Unmute Tab"
+msgstr "Varaq ovozini yoqiş"
