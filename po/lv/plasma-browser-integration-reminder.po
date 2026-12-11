@@ -21,7 +21,7 @@ msgstr ""
 #: browserintegrationreminder.cpp:142
 #, kde-format
 msgid "Get Plasma Browser Integration"
-msgstr "Iegūstiet Plasma pārlūka integrāciju"
+msgstr "Iegūt „Plasma“ pārlūka integrāciju"
 
 #: browserintegrationreminder.cpp:170
 #, kde-format

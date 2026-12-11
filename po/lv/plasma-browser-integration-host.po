@@ -35,7 +35,7 @@ msgid ""
 "this download from the browser window."
 msgstr ""
 "Šāda veida datne var kaitēt jūsu datoram. Ja vēlaties to paturēt, pieņemiet "
-"no lejupielādi pārlūkprogrammas logā."
+"šo lejupielādi pārlūkprogrammas logā."
 
 #: downloadjob.cpp:261
 #, kde-format
@@ -60,7 +60,7 @@ msgstr "Datne ir pārāk liela, lai to lejupielādētu."
 #: downloadjob.cpp:266
 #, kde-format
 msgid "The file possibly contains malicious contents."
-msgstr "Šī datne var saturēt ļaunprātīgu informāciju"
+msgstr "Šī datne, iespējams, satur ļaunprātīgu saturu."
 
 #: downloadjob.cpp:267
 #, kde-format
@@ -75,7 +75,7 @@ msgstr "Tīkla kļūda."
 #: downloadjob.cpp:270
 #, kde-format
 msgid "The network operation timed out."
-msgstr "Tīkla operatora noildze."
+msgstr "Tīkla darbībai iestājās noildze."
 
 #: downloadjob.cpp:271
 #, kde-format
@@ -90,7 +90,7 @@ msgstr "Serveris vairs nav sasniedzams."
 #: downloadjob.cpp:274
 #, kde-format
 msgid "A server error has occurred."
-msgstr "Servera kļūda"
+msgstr "Servera kļūda."
 
 #: downloadjob.cpp:278
 #, kde-format
@@ -139,4 +139,4 @@ msgstr "Apklusināt cilni"
 #: tabsrunnerplugin.cpp:43
 #, kde-format
 msgid "Unmute Tab"
-msgstr "Atļaut cilnei skaņas"
+msgstr "Ieslēgt cilnes skaņu"
