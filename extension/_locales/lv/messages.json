@@ -1,6 +1,6 @@
 {
     "browseraction_mpris_enable_on": {
-        "message": "Atļaut multivides vadību no:"
+        "message": "Ieslēgt multivides vadību šajās vietnēs:"
     },
     "browseraction_mpris_title": {
         "message": "Multivides vadība"
@@ -21,7 +21,7 @@
         "message": "Pārliecinieties, ka „plasma-browser-integration“ pakotne ir korekti instalēta un ka sistēmā darbojas „Plasma“ 5.13 vai vēlāka versija."
     },
     "general_error_startup_failed_title": {
-        "message": "Neizdevās savienoties ar vietējo saimnieksistēmu"
+        "message": "Neizdevās savienoties ar vietējo saimnieksistēmu."
     },
     "general_error_startup_failed_wiki_link": {
         "message": "Vairāk informācijas atradīsiet projekta vikilapā"
@@ -39,7 +39,7 @@
         "message": "Atvērt ar „KDE Connect“"
     },
     "options_about_bugs": {
-        "message": "Ja atrodat kļūdu, pārbaudiet <a href=\"$1\">ziņoto kļūdu sarakstu</a>, bet, ja par kļūdu nav ziņots,<a href=\"$2\">iesniedziet kļūdas ziņojumu</a>."
+        "message": "Ja atrodat kļūdu, pārbaudiet <a href=\"$1\">ziņoto kļūdu sarakstu</a>, bet, ja par kļūdu nav ziņots, <a href=\"$2\">iesniedziet kļūdas ziņojumu</a>."
     },
     "options_about_changelog_link": {
         "message": "Skatīt izmaiņu žurnālu"
@@ -51,7 +51,7 @@
         "message": "Šo pārlūkprogrammas paplašinājumu izveidoja <a href=\"$1\">KDE kopiena</a>. Vairāk informācijas par šo projektu atradīsiet <a href=\"$2\">KDE kopienas vikilapā</a>."
     },
     "options_about_donate": {
-        "message": "Ja redzētais patīk, apsveriet <a href=\"$1\">ziedot KDE</a>, kas mums ļaus turpināt veidot labāko iespējamo brīvo programmatūru."
+        "message": "Ja redzētais patīk, apsveriet iespēju <a href=\"$1\">ziedot KDE</a>, kas mums ļaus turpināt veidot labāko iespējamo brīvo programmatūru."
     },
     "options_about_extension_version": {
         "message": "Paplašinājuma versija: $1"
@@ -123,7 +123,7 @@
         "message": "Multivides vadība"
     },
     "options_plugin_purpose_description": {
-        "message": "Konteksta izvēlnei pievieno „Kopīgot...“ ierakstu"
+        "message": "Konteksta izvēlnei pievieno ierakstu „Koplietot...“."
     },
     "options_plugin_purpose_title": {
         "message": "Satura kopīgošana"
@@ -132,7 +132,7 @@
         "message": "Pārliecinieties, ka <a id=\"$1\" href=\"$2\">„Plasma“ meklēšanas iestatījumos</a> ir ieslēgts „Pārlūka ciļņu“ modulis."
     },
     "options_plugin_tabsrunner_title": {
-        "message": "Atrodiet pārlūkprogrammas cilnes „Palaista komandu“ logā."
+        "message": "Meklēt pārlūkprogrammas cilnes logā „Palaist komandu“"
     },
     "options_save_failed": {
         "message": "Neizdevās saglabāt iestatījumus"
@@ -165,7 +165,7 @@
         "message": "Lai meklētu pārlūkprogrammas vēsturē, ir nepieciešamas papildu atļaujas."
     },
     "permission_request_historyrunner_2": {
-        "message": "Šo iespēju varat izslēgt<a id=\"$1\" href=\"$2\">„Plasma“ meklēšanas iestatījumos</a>."
+        "message": "Šo iespēju varat izslēgt <a id=\"$1\" href=\"$2\">„Plasma“ meklēšanas iestatījumos</a>."
     },
     "permission_request_title": {
         "message": "Nepieciešamas papildu atļaujas"
@@ -180,12 +180,12 @@
         "message": "Kopīgošana neizdevās"
     },
     "purpose_share_finished_text": {
-        "message": "Kopīgotā satura saite ($1) ir iekopēt starpliktuvē."
+        "message": "Kopīgotā satura saite ($1) ir iekopēta starpliktuvē."
     },
     "purpose_share_finished_title": {
         "message": "Saturs ir kopīgots"
     },
     "store_description": {
-        "message": "Efektīvi dariet vairākus darbus vienlaicīgi, kontrolējot pārlūkprogrammas funkcijas no darbvirsmas pat tad, ja „Chrome“ ir ieslēgts fonā. Pārvaldiet audio un video atskaņošanu, paziņojumu zonā apskatiet lejupielādes, nosūtiet datnes uz telefonu ar „KDE Connect“ un daudz ko citu no „KDE Plasma“ darbvirsmas!\\n\\nLai šis papildinājums strādātu, ierīcē ir jāieinstalē „plasma-browser-integration“ pakotne. To vajadzētu nodrošināt jūsu operētājsistēmas versijas izplatītājam, kas piedāvā „Plasma“ 5.13. vai vēlāku versiju.\\n\\nPIEZĪME: „Debian“ šo paplašinājumu neatbalsta."
+        "message": "Efektīvi dariet vairākus darbus vienlaicīgi, kontrolējot pārlūkprogrammas funkcijas no darbvirsmas pat tad, ja „Chrome“ ir ieslēgts fonā. Pārvaldiet audio un video atskaņošanu, paziņojumu zonā apskatiet lejupielādes, nosūtiet datnes uz telefonu ar „KDE Connect“ un daudz ko citu no „KDE Plasma“ darbvirsmas!\\n\\nLai šis paplašinājums strādātu, ierīcē ir jāieinstalē „plasma-browser-integration“ pakotne. Tai vajadzētu būt pieejamai jūsu distribūcijas pakotņu pārvaldniekā, ja izmantojat „Plasma“ 5.13 vai jaunāku versiju.\\n\\nPIEZĪME: „Debian“ šo paplašinājumu neatbalsta."
     }
 }
