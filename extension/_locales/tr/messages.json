@@ -9,7 +9,7 @@
         "message": "Plasma Tarayıcı Tümleştirmesi"
     },
     "general_error_host_disconnected_title": {
-        "message": "Yerel makine bağlantısı beklenmedik bir biçimde kesildi."
+        "message": "Yerel ana bilgisayar bağlantısı beklenmedik bir biçimde kesildi."
     },
     "general_error_not_supported_os": {
         "message": "Bu uzantı yalnızca Linux ve FreeBSD üzerinde desteklenir."
@@ -21,7 +21,7 @@
         "message": "“plasma-browser-integration” paketinin ve Plasma 5.13 veya daha güncel bir sürümün kurulu olduğundan emin olun."
     },
     "general_error_startup_failed_title": {
-        "message": "Yerel makineye bağlanamadı."
+        "message": "Yerel ana bilgisayara bağlanamadı."
     },
     "general_error_startup_failed_wiki_link": {
         "message": "Daha fazla bilgi için proje viki sayfasını ziyaret edin"
@@ -57,7 +57,7 @@
         "message": "Uzantı sürümü: $1"
     },
     "options_about_host_version": {
-        "message": "Makine sürümü: $1"
+        "message": "Ana bilgisayar sürümü: $1"
     },
     "options_about_kde": {
         "message": "KDE; dünyanın dört bir yanında bulunan ve <a href=\"$1\">Özgür Yazılım</a> geliştirme felsefesini benimsemiş yazılım mühendislerinin, sanatçıların, yazarların ve çevirmenlerin katılımı ile oluşmuş bir topluluktur. KDE; Plasma masaüstü ortamını, yüzlerce uygulamayı ve bu uygulamaları destekleyen çok sayıda yazılım kitaplığını geliştirir. KDE, iş birliğine dayalı bir kuruluştur: yönünü veya ürünlerini tek başına denetleyen bir kuruluş yoktur. Bunun yerine, dünyanın en iyi özgür yazılımlarını oluşturma ortak ereğine ulaşmak için birlikte çalışıyoruz. Siz de dâhil olmak üzere herkes KDE projesine <a href=\"$2\">katılıp katkıda bulunabilir</a>. KDE topluluğu ve ürettiği yazılımlar hakkında daha fazla bilgi almak için <a href=\"$3\">$3</a> adresini ziyaret edin."
