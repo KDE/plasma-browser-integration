@@ -60,7 +60,7 @@
         "message": "Saimnieksistēmas versija: $1"
     },
     "options_about_kde": {
-        "message": "KDE ir vispasaules programmētāju, mākslinieku, rakstnieku, tulkotāju un citu veidotāju kopiena, kuras mērķis ir <a href=\"$1\">brīvās programmatūras</a> izstrāde. KDE veido „Plasma“ darbvirsmu, simtiem programmu un daudzas programmatūras bibliotēkas, kas ir tām pamatā. KDE ir uz sadarbību vērsts projekts — tā virzību vai galarezultātu nekontrolē kāda atsevišķa vienība, bet gan mēs strādājam kopā, lai sasniegtu vienotu mērķi radīt pasaulē labāko brīvo programmatūru. Visi ir aicināti <a href=\"$2\">pievienoties un iesaistīties</a> KDE projektā, tostarp arī tu. Apmeklējiet <a href=\"$3\">$3</a>, lai uzzinātu vairāk par KDE kopienu un mūsu veidoto programmatūru."
+        "message": "KDE ir vispasaules programmētāju, mākslinieku, rakstnieku, tulkotāju un citu veidotāju kopiena, kuras mērķis ir <a href=\"$1\">brīvās programmatūras</a> izstrāde. KDE veido „Plasma“ darbvirsmu, simtiem lietotņu un daudzas programmatūras bibliotēkas, kas ir tām pamatā. KDE ir uz sadarbību vērsts projekts — tā virzību vai galarezultātu nekontrolē kāda atsevišķa vienība, bet gan mēs strādājam kopā, lai sasniegtu vienotu mērķi radīt pasaulē labāko brīvo programmatūru. Visi ir aicināti <a href=\"$2\">pievienoties un iesaistīties</a> KDE projektā, tostarp arī tu. Apmeklējiet <a href=\"$3\">$3</a>, lai uzzinātu vairāk par KDE kopienu un mūsu veidoto programmatūru."
     },
     "options_about_license": {
         "message": "Licence: <a href=\"$1\">GNU Vispārējā publiskā licence, 3. versija</a>"
