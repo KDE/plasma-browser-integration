@@ -76,8 +76,14 @@
                                 return; // continue
                             }
 
-                            // We only have Strings or the "artwork" Array, so a toString() comparison should suffice...
-                            dirty |= (value.toString() !== (oldMetadata[key] || "").toString());
+                            // Compare as JSON since "artwork" is an Array of Objects
+                            try {
+                                dirty |= (JSON.stringify(value) !== JSON.stringify(oldMetadata[key] || ""));
+                            } catch (e) {
+                                // Cannot be serialized, assume it changed
+                                console.warn("Failed to compare media session metadata", key, e);
+                                dirty = true;
+                            }
 
                             newMetadata[key] = value;
                         });
