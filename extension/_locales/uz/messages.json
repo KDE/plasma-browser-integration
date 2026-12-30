@@ -12,7 +12,7 @@
         "message": "Mahalliy xost kutilmaganda uzilib qoldi."
     },
     "general_error_not_supported_os": {
-        "message": "Uşbu kengaytma faqat Linux va FreeBSD-da qöllab-quvvatlanadi."
+        "message": "Uşbu kengaytma faqat Linux va FreeBSDda qöllab-quvvatlanadi."
     },
     "general_error_not_supported_os_title": {
         "message": "Qöllab-quvvatlanmaydigan operatsion tizim"
@@ -51,7 +51,7 @@
         "message": "Uşbu brauzer kengaytmasi <a href=\"$1\">KDE hamjamiyati</a> tomonidan yaratilgan. Uşbu loyiha haqida batafsil maʼlumotni <a href=\"$2\">KDE hamjamiyati vikisida</a> topişingiz mumkin."
     },
     "options_about_donate": {
-        "message": "Agar sizga körganlaringiz maʼqul kelgan bölsa, imkon qadar eng yaxşi erkin dasturiy taʼminotni yaratişda davom etişimiz uçun <a href=\"$1\">KDE-ga xayriya qilişni</a> öylab köring."
+        "message": "Agar sizga körganlaringiz maʼqul kelgan bölsa, imkon qadar eng yaxşi erkin dasturiy taʼminotni yaratişda davom etişimiz uçun <a href=\"$1\">KDEga xayriya qilişni</a> öylab köring."
     },
     "options_about_extension_version": {
         "message": "Kengaytma versiyasi: $1"
