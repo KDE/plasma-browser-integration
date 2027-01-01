@@ -7,6 +7,7 @@
 
 #include <QDBusConnection>
 #include <QDBusConnectionInterface>
+#include <QDBusContext>
 #include <QDBusMessage>
 #include <QDBusObjectPath>
 #include <QDBusUnixFileDescriptor>
@@ -115,7 +116,7 @@ public:
     }
 };
 
-class BrowserIntegrationFlatpakIntegrator : public KDEDModule
+class BrowserIntegrationFlatpakIntegrator : public KDEDModule, protected QDBusContext
 {
     Q_OBJECT
     Q_CLASSINFO("D-Bus Interface", "org.kde.plasma.browser.integration.FlatpakIntegrator")
@@ -183,6 +184,11 @@ public Q_SLOTS:
               const QDBusUnixFileDescriptor &stdout,
               const QDBusUnixFileDescriptor &stderr)
     {
+        if (args.size() < 1 || args.size() > 2) {
+            sendErrorReply(QDBusError::InvalidArgs);
+            return;
+        }
+
         // Gets deleted either on exit or when the remote disconnects from the sockets (see openAndMonitor)
         new Integrator(appId, args, stdin, stdout, stderr, this);
     }
